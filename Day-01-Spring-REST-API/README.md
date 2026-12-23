@@ -56,3 +56,4 @@ Student records are temporarily stored in memory using ConcurrentHashMap. Record
 ## 8. Project Status
 
 Exercise 1: Completed.
+**Status:** Day 01 Exercise completed.

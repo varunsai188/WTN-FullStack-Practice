@@ -1,0 +1,81 @@
+
+.props-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f1f5f9;
+}
+
+.props-header {
+  background: #173b70;
+  color: white;
+  padding: 30px 6%;
+  text-align: center;
+}
+
+.props-header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.props-header p {
+  color: #dbeafe;
+  font-size: 15px;
+}
+
+.props-main {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  flex: 1;
+}
+
+.props-title {
+  margin-bottom: 25px;
+}
+
+.props-title h2 {
+  color: #172554;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.props-title p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.props-student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.props-footer {
+  background: #173b70;
+  color: #dbeafe;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .props-student-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .props-main {
+    padding: 25px 15px;
+  }
+
+  .props-student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .props-header h1 {
+    font-size: 23px;
+  }
+}

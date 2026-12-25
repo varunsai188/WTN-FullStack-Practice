@@ -1,0 +1,49 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  text-align: center;
+  background-color: #ffffff;
+  color: #222222;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-card h1 {
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+.welcome-card h2 {
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.student-details {
+  text-align: left;
+  background-color: #f1f5f9;
+  padding: 15px 20px;
+  border-radius: 10px;
+  line-height: 1.8;
+}
+
+.welcome-message {
+  margin-top: 25px;
+  color: #2563eb;
+  font-weight: bold;
+}

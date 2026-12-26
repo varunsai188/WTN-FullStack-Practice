@@ -1,0 +1,1 @@
+Node.js streams process data in chunks.

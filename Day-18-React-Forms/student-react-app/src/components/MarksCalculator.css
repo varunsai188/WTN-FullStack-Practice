@@ -1,0 +1,127 @@
+
+.marks-container {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+}
+
+.marks-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.marks-heading h2 {
+  color: #172554;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.marks-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.marks-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.marks-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.marks-field label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.marks-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+}
+
+.marks-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.calculate-btn {
+  display: block;
+  width: 100%;
+  margin-top: 28px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #1d4ed8;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calculate-btn:hover {
+  background: #1e40af;
+}
+
+.marks-result {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.marks-result h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.result-item,
+.result-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.result-item strong {
+  color: #172554;
+}
+
+.result-status {
+  border-bottom: none;
+}
+
+.pass {
+  color: #15803d;
+}
+
+.fail {
+  color: #dc2626;
+}
+
+@media (max-width: 600px) {
+  .marks-container {
+    padding: 20px;
+  }
+
+  .marks-input-grid {
+    grid-template-columns: 1fr;
+  }
+}

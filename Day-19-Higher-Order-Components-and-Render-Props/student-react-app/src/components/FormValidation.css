@@ -1,0 +1,116 @@
+
+.validation-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: #f1f4fa;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.validation-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.validation-heading span {
+  color: #647cf0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.validation-heading h1 {
+  color: #243b63;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.validation-heading p {
+  color: #94a3b8;
+}
+
+.validation-card {
+  max-width: 580px;
+  margin: auto;
+  padding: 30px;
+  background: #172036;
+  border-radius: 16px;
+  color: #fff;
+}
+
+.validation-card h2 {
+  margin: 0 0 5px;
+}
+
+.validation-description {
+  color: #9caac0;
+  margin-bottom: 25px;
+}
+
+.validation-field {
+  margin-bottom: 18px;
+}
+
+.validation-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.validation-field input,
+.validation-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #39465f;
+  border-radius: 8px;
+  background: #10182a;
+  color: white;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.validation-field input:focus,
+.validation-field select:focus {
+  border-color: #8195ff;
+}
+
+.validation-field small {
+  display: block;
+  color: #ff8585;
+  margin-top: 7px;
+  font-size: 12px;
+}
+
+.validation-card button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #647cf0;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.validation-card button:hover {
+  background: #5269dc;
+}
+
+.validation-success {
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid #328b67;
+  border-radius: 8px;
+  background: #163c32;
+  color: #8af0bd;
+  font-size: 14px;
+}
+
+.validation-footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+}

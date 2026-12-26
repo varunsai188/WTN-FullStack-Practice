@@ -1,0 +1,147 @@
+.uncontrolled-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: #f0f3fa;
+  color: #17213a;
+  font-family: Arial, sans-serif;
+}
+
+.uncontrolled-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.uncontrolled-tag {
+  color: #647bea;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.uncontrolled-heading h1 {
+  margin: 14px 0 8px;
+  font-size: 34px;
+  color: #203b68;
+}
+
+.uncontrolled-heading p {
+  color: #8995a8;
+  font-size: 14px;
+}
+
+.uncontrolled-card {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #172138;
+  color: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(20, 30, 55, 0.12);
+}
+
+.uncontrolled-card h2 {
+  margin: 0 0 5px;
+  font-size: 21px;
+}
+
+.uncontrolled-description {
+  margin: 0 0 25px;
+  color: #aab5ca;
+  font-size: 14px;
+}
+
+.uncontrolled-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 19px;
+  gap: 8px;
+}
+
+.uncontrolled-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e6ebf5;
+}
+
+.uncontrolled-field input,
+.uncontrolled-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #39465f;
+  border-radius: 8px;
+  background: #101a2d;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.uncontrolled-field input:focus,
+.uncontrolled-field select:focus {
+  border-color: #8295ff;
+  box-shadow: 0 0 0 2px rgba(130, 149, 255, 0.15);
+}
+
+.uncontrolled-submit {
+  width: 100%;
+  padding: 13px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #647bea;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.uncontrolled-submit:hover {
+  background: #5069d6;
+}
+
+.uncontrolled-result {
+  margin-top: 25px;
+  padding: 18px;
+  border: 1px solid #3d4d6a;
+  border-radius: 10px;
+  background: #222f49;
+  color: #dce5ff;
+}
+
+.uncontrolled-result h3 {
+  margin: 0 0 15px;
+  color: #91a3ff;
+  font-size: 17px;
+}
+
+.uncontrolled-result p {
+  margin: 9px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.uncontrolled-result strong {
+  color: white;
+}
+
+.uncontrolled-footer {
+  margin-top: 35px;
+  text-align: center;
+  color: #8995a8;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .uncontrolled-page {
+    padding: 35px 14px;
+  }
+
+  .uncontrolled-heading h1 {
+    font-size: 27px;
+  }
+
+  .uncontrolled-card {
+    padding: 22px;
+  }
+}

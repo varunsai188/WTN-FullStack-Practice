@@ -1,0 +1,145 @@
+
+.lifecycle-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 45px 24px;
+  color: #e8edf7;
+}
+
+.lifecycle-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lifecycle-heading span {
+  color: #6378ed;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.lifecycle-heading h1 {
+  color: #263b70;
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 14px 0;
+}
+
+.lifecycle-heading p {
+  color: #a7b1c5;
+}
+
+.lifecycle-controls {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.lifecycle-card,
+.lifecycle-empty {
+  background: #171f32;
+  border: 1px solid #303c55;
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 22px;
+}
+
+.lifecycle-number {
+  color: #8b9cff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.lifecycle-card h2,
+.lifecycle-empty h2 {
+  color: #f1f4ff;
+  margin: 12px 0;
+}
+
+.lifecycle-card p,
+.lifecycle-empty p {
+  color: #a7b1c5;
+  line-height: 1.6;
+}
+
+.lifecycle-counter {
+  background: #202c43;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 22px 0;
+  text-align: center;
+}
+
+.lifecycle-counter span {
+  display: block;
+  color: #a7b1c5;
+  margin-bottom: 8px;
+}
+
+.lifecycle-counter strong {
+  color: #8b9cff;
+  font-size: 42px;
+}
+
+.lifecycle-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lifecycle-page button {
+  padding: 12px 22px;
+  background: #6378ed;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lifecycle-page button:hover {
+  background: #5064d6;
+}
+
+.lifecycle-page button.lifecycle-reset {
+  background: #35435d;
+}
+
+.lifecycle-info {
+  margin-top: 25px;
+  padding: 18px;
+  background: #202c43;
+  border-radius: 12px;
+}
+
+.lifecycle-info h3 {
+  color: #8b9cff;
+  margin-top: 0;
+}
+
+.lifecycle-info ul {
+  color: #c2cbe0;
+  line-height: 2;
+}
+
+.lifecycle-empty {
+  text-align: center;
+  border-color: #6378ed;
+}
+
+.lifecycle-footer {
+  text-align: center;
+  color: #8491aa;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .lifecycle-page {
+    padding: 30px 15px;
+  }
+
+  .lifecycle-card,
+  .lifecycle-empty {
+    padding: 20px;
+  }
+}

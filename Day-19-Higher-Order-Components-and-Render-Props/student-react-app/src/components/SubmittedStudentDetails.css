@@ -1,0 +1,181 @@
+.submitted-page {
+  width: min(680px, 92%);
+  margin: 45px auto;
+  color: #eaf0ff;
+}
+
+.submitted-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.submitted-tag {
+  color: #7187ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.submitted-heading h1 {
+  color: #243d68;
+  font-size: 34px;
+  margin: 14px 0 8px;
+}
+
+.submitted-heading p,
+.submitted-description {
+  color: #a5b1c5;
+}
+
+.submitted-card,
+.student-output {
+  background: #172238;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 30px rgba(20, 35, 60, 0.08);
+}
+
+.submitted-card h2,
+.student-output h2 {
+  margin: 0 0 6px;
+  color: #ffffff;
+}
+
+.submitted-description {
+  margin: 0 0 24px;
+}
+
+.submitted-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.submitted-card label {
+  color: #eaf0ff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.submitted-card input,
+.submitted-card select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #3b4963;
+  border-radius: 8px;
+  background: #101a2c;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.submitted-card input:focus,
+.submitted-card select:focus {
+  outline: 2px solid #7187ff;
+  border-color: transparent;
+}
+
+.submitted-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.submitted-actions button {
+  flex: 1;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #6278ed;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submitted-actions .reset-button {
+  background: #3b4963;
+}
+
+.submitted-actions button:hover {
+  filter: brightness(1.12);
+}
+
+.student-output {
+  border: 1px solid #344766;
+}
+
+.output-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.output-heading p {
+  color: #a5b1c5;
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.success-mark {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #145c47;
+  color: #75f0bd;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.student-detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #34435d;
+}
+
+.student-detail-row:last-child {
+  border-bottom: none;
+}
+
+.student-detail-row span {
+  color: #a5b1c5;
+}
+
+.student-detail-row strong {
+  color: #ffffff;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.submitted-footer {
+  text-align: center;
+  color: #8794aa;
+  font-size: 12px;
+  padding: 15px;
+}
+
+@media (max-width: 550px) {
+  .submitted-heading h1 {
+    font-size: 27px;
+  }
+
+  .submitted-card,
+  .student-output {
+    padding: 20px;
+  }
+
+  .student-detail-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .student-detail-row strong {
+    text-align: left;
+  }
+}

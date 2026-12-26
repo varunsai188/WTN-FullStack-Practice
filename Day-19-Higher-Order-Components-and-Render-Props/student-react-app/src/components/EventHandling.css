@@ -1,0 +1,137 @@
+
+.events-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 45px 24px;
+  color: #e8edf7;
+}
+
+.events-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.events-tag {
+  display: inline-block;
+  color: #8b9cff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.events-heading h1 {
+  font-size: clamp(30px, 5vw, 42px);
+  margin: 0 0 12px;
+}
+
+.events-heading p,
+.event-card p {
+  color: #a7b1c5;
+  line-height: 1.6;
+}
+
+.event-card {
+  background: #171f32;
+  border: 1px solid #303c55;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 22px;
+}
+
+.event-number {
+  color: #8b9cff;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.event-card h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.event-card label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #cbd5e7;
+  font-weight: 600;
+}
+
+.event-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  background: #0e1524;
+  border: 1px solid #3b4965;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.event-card input:focus {
+  border-color: #8b9cff;
+}
+
+.counter-display {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 18px 0;
+  color: #9eafff;
+}
+
+.event-button {
+  margin-top: 16px;
+  padding: 12px 22px;
+  background: #6378ed;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.event-button:hover {
+  background: #5064d6;
+}
+
+.live-preview,
+.success-message {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  margin-top: 18px;
+  border-radius: 10px;
+  background: #202c43;
+}
+
+.live-preview span {
+  color: #9eafff;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.success-message {
+  border: 1px solid #267d62;
+  color: #8de0bd;
+}
+
+.events-footer {
+  text-align: center;
+  color: #8491aa;
+  font-size: 13px;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .events-page {
+    padding: 30px 15px;
+  }
+
+  .event-card {
+    padding: 20px;
+  }
+}

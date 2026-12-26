@@ -1,0 +1,128 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5fb;
+  color: #1e293b;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 65px 20px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.day-label {
+  display: inline-block;
+  color: #6378ed;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.app-header h1 {
+  font-size: 36px;
+  color: #243b68;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: #8995a8;
+  font-size: 15px;
+}
+
+.demo-card {
+  width: 100%;
+  max-width: 650px;
+  background: #172137;
+  color: #f8fafc;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(22, 34, 58, 0.14);
+}
+
+.card-label {
+  display: inline-block;
+  color: #899cff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  margin-bottom: 12px;
+}
+
+.demo-card h2 {
+  font-size: 23px;
+  margin-bottom: 22px;
+  color: #ffffff;
+}
+
+.demo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #24334e;
+  border: 1px solid #344563;
+}
+
+.demo-item:last-child {
+  margin-bottom: 0;
+}
+
+.demo-item strong {
+  color: #aebdff;
+  font-size: 14px;
+}
+
+.demo-item span {
+  color: #f1f5f9;
+  font-size: 14px;
+  text-align: right;
+}
+
+.app-footer {
+  margin-top: 30px;
+  color: #8995a8;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 40px 16px 25px;
+  }
+
+  .app-header h1 {
+    font-size: 27px;
+  }
+
+  .demo-card {
+    padding: 22px 18px;
+  }
+
+  .demo-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .demo-item span {
+    text-align: left;
+  }
+}

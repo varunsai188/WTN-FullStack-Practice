@@ -1,0 +1,145 @@
+
+.effect-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 45px 24px;
+  color: #e8edf7;
+}
+
+.effect-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.effect-heading span {
+  color: #6378ed;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.effect-heading h1 {
+  color: #263b70;
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 14px 0;
+}
+
+.effect-heading p {
+  color: #a7b1c5;
+}
+
+.effect-controls {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.effect-card,
+.effect-empty {
+  background: #171f32;
+  border: 1px solid #303c55;
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 22px;
+}
+
+.effect-tag {
+  color: #8b9cff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.effect-card h2,
+.effect-empty h2 {
+  color: #f1f4ff;
+  margin: 12px 0;
+}
+
+.effect-card p,
+.effect-empty p {
+  color: #a7b1c5;
+  line-height: 1.6;
+}
+
+.effect-counter {
+  background: #202c43;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 22px 0;
+  text-align: center;
+}
+
+.effect-counter span {
+  display: block;
+  color: #a7b1c5;
+  margin-bottom: 8px;
+}
+
+.effect-counter strong {
+  color: #8b9cff;
+  font-size: 42px;
+}
+
+.effect-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.effect-page button {
+  padding: 12px 22px;
+  background: #6378ed;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.effect-page button:hover {
+  background: #5064d6;
+}
+
+.effect-page button.effect-reset {
+  background: #35435d;
+}
+
+.effect-info {
+  margin-top: 25px;
+  padding: 18px;
+  background: #202c43;
+  border-radius: 12px;
+}
+
+.effect-info h3 {
+  color: #8b9cff;
+  margin-top: 0;
+}
+
+.effect-info ul {
+  color: #c2cbe0;
+  line-height: 2;
+}
+
+.effect-empty {
+  text-align: center;
+  border-color: #6378ed;
+}
+
+.effect-footer {
+  text-align: center;
+  color: #8491aa;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .effect-page {
+    padding: 30px 15px;
+  }
+
+  .effect-card,
+  .effect-empty {
+    padding: 20px;
+  }
+}
